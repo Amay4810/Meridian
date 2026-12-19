@@ -7,7 +7,12 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, CheckCircle2, AlertCircle, Paperclip } from "lucide-react";
-import { EnquirySchema, type EnquiryPayload } from "@/lib/enquiry-schema";
+import {
+  EnquirySchema,
+  Step1Schema,
+  Step2Schema,
+  type EnquiryPayload,
+} from "@/lib/enquiry-schema";
 import { MOTION_EASE } from "@/lib/motion/tokens";
 import { cn } from "@/lib/utils";
 
@@ -64,7 +69,7 @@ export function EnquiryWizard({
 
   const form = useForm<EnquiryPayload>({
     resolver: zodResolver(EnquirySchema),
-    mode: "onTouched",
+    mode: "onChange",
     defaultValues: {
       fullName: "",
       companyName: "",
@@ -126,10 +131,24 @@ export function EnquiryWizard({
 
   const handleNext = async () => {
     setServerError(null);
-    const valid = await form.trigger(STEP_FIELDS[stepIndex]);
-    if (valid) {
-      setStepIndex((prev) => Math.min(prev + 1, steps.length - 1));
+    const fields = STEP_FIELDS[stepIndex];
+    form.clearErrors(fields);
+
+    const values = form.getValues();
+    const schema = stepIndex === 0 ? Step1Schema : Step2Schema;
+    const result = schema.safeParse(values);
+
+    if (!result.success) {
+      for (const issue of result.error.issues) {
+        const field = issue.path[0] as keyof EnquiryPayload | undefined;
+        if (field) {
+          form.setError(field, { type: "manual", message: issue.message });
+        }
+      }
+      return;
     }
+
+    setStepIndex((prev) => Math.min(prev + 1, steps.length - 1));
   };
 
   const handleBack = () => {

@@ -20,7 +20,7 @@ interface ParallaxImageProps {
 export function ParallaxImage({
   children,
   className,
-  offset = 24,
+  offset = 30,
 }: ParallaxImageProps) {
   const wrapperRef = useRef<HTMLDivElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
@@ -32,7 +32,7 @@ export function ParallaxImage({
     const ctx = gsap.context(() => {
       gsap.fromTo(
         innerRef.current,
-        { y: -offset, scale: 1.08 },
+        { y: -offset, scale: 1.1 },
         {
           y: offset,
           scale: 1,
@@ -41,7 +41,7 @@ export function ParallaxImage({
             trigger: wrapperRef.current,
             start: "top bottom",
             end: "bottom top",
-            scrub: 0.8,
+            scrub: 0.75,
           },
         }
       );

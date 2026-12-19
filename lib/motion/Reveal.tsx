@@ -15,7 +15,7 @@ interface RevealProps {
 export function Reveal({
   children,
   delay = 0,
-  y = 24,
+  y = 36,
   duration = MOTION_DURATION.reveal,
   className,
 }: RevealProps) {
@@ -27,8 +27,8 @@ export function Reveal({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, y, scale: 0.985 }}
+      whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={VIEWPORT_ONCE}
       transition={{ duration, delay, ease: MOTION_EASE }}
       className={className}
@@ -63,12 +63,16 @@ export function MaskedLine({
   }
 
   return (
-    <span className="block overflow-hidden pb-[0.06em] -mb-[0.06em]">
+    <span className="block overflow-hidden pb-[0.08em] -mb-[0.08em]">
       <motion.span
         className={`block ${className ?? ""}`}
-        initial={{ y: "106%", opacity: 0 }}
-        animate={mountImmediate ? { y: "0%", opacity: 1 } : undefined}
-        whileInView={mountImmediate ? undefined : { y: "0%", opacity: 1 }}
+        initial={{ y: "108%", opacity: 0, filter: "blur(6px)" }}
+        animate={
+          mountImmediate ? { y: "0%", opacity: 1, filter: "blur(0px)" } : undefined
+        }
+        whileInView={
+          mountImmediate ? undefined : { y: "0%", opacity: 1, filter: "blur(0px)" }
+        }
         viewport={mountImmediate ? undefined : VIEWPORT_ONCE}
         transition={{ duration, delay, ease: MOTION_EASE }}
       >
@@ -129,10 +133,11 @@ export function StaggerItem({
   return (
     <motion.div
       variants={{
-        hidden: { opacity: 0, y: 22 },
+        hidden: { opacity: 0, y: 34, scale: 0.97 },
         visible: {
           opacity: 1,
           y: 0,
+          scale: 1,
           transition: { duration: MOTION_DURATION.reveal, ease: MOTION_EASE },
         },
       }}

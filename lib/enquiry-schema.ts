@@ -46,3 +46,18 @@ export const EnquirySchema = z.object({
 });
 
 export type EnquiryPayload = z.infer<typeof EnquirySchema>;
+
+export const Step1Schema = EnquirySchema.pick({
+  fullName: true,
+  companyName: true,
+  country: true,
+  corporateEmail: true,
+  contactNumber: true,
+});
+
+export const Step2Schema = EnquirySchema.pick({
+  enquiryType: true,
+  commodity: true,
+  quantitySchedule: true,
+  specifications: true,
+});

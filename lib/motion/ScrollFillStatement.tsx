@@ -29,16 +29,18 @@ export function ScrollFillStatement({ text, className }: ScrollFillStatementProp
 
       gsap.fromTo(
         words,
-        { opacity: 0.22 },
+        { opacity: 0.2, y: 5, color: "#8E9BAE" },
         {
           opacity: 1,
+          y: 0,
+          color: "#0B1730",
           stagger: 0.08,
           ease: "none",
           scrollTrigger: {
             trigger: containerRef.current,
-            start: "top 82%",
-            end: "bottom 52%",
-            scrub: 0.75,
+            start: "top 84%",
+            end: "bottom 50%",
+            scrub: 0.65,
           },
         }
       );

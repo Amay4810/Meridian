@@ -89,7 +89,7 @@ export function SiteHeader({ navItems, onOpenSearch }: SiteHeaderProps) {
           style={{ scaleX: prefersReduced ? 0 : scaleX, opacity: scrolled ? 0.85 : 0 }}
         />
 
-        <div className="mx-auto flex h-[72px] max-w-[1600px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-[72px] max-w-[1600px] items-center justify-between gap-2 xl:gap-3 2xl:gap-4 px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
             aria-label="Meridian Global Resources Home"
@@ -98,10 +98,10 @@ export function SiteHeader({ navItems, onOpenSearch }: SiteHeaderProps) {
             <MeridianWordmark />
           </Link>
 
-          {/* Desktop Primary Navigation (1280px+ to avoid any cramping) */}
+          {/* Desktop Primary Navigation (1280px+ with compact xl spacing so right CTA never clips) */}
           <nav
             aria-label="Primary navigation"
-            className="hidden xl:flex items-center gap-1 2xl:gap-2"
+            className="hidden xl:flex min-w-0 items-center justify-center gap-0.5 2xl:gap-1.5"
           >
             {navItems.map((item) => {
               const active =
@@ -114,7 +114,7 @@ export function SiteHeader({ navItems, onOpenSearch }: SiteHeaderProps) {
                   href={item.href}
                   prefetch
                   className={cn(
-                    "relative whitespace-nowrap rounded-full px-2.5 2xl:px-3 py-1.5 text-[12.5px] 2xl:text-[13px] font-medium transition-colors duration-200",
+                    "relative whitespace-nowrap rounded-full px-2 2xl:px-3 py-1.5 text-[12px] 2xl:text-[13px] font-medium transition-colors duration-200",
                     active
                       ? "text-[#0B1730]"
                       : "text-[#4A5668] hover:text-[#0B1730]"
@@ -124,7 +124,7 @@ export function SiteHeader({ navItems, onOpenSearch }: SiteHeaderProps) {
                   {active && (
                     <motion.span
                       layoutId="activeNavIndicator"
-                      className="absolute inset-x-2.5 -bottom-[1px] h-[1.5px] rounded-full bg-[#2F6BDB]"
+                      className="absolute inset-x-2 -bottom-[1px] h-[1.5px] rounded-full bg-[#2F6BDB]"
                       transition={{ duration: 0.35, ease: MOTION_EASE }}
                     />
                   )}
@@ -134,18 +134,18 @@ export function SiteHeader({ navItems, onOpenSearch }: SiteHeaderProps) {
           </nav>
 
           {/* Right Action Controls */}
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               type="button"
               onClick={onOpenSearch}
               aria-label="Quick search (Ctrl+K)"
               title="Quick search (Ctrl+K / ⌘K)"
               className={cn(
-                "inline-flex h-9 items-center gap-2 rounded-full border border-[#E2E6EC] bg-white/75 px-3 text-xs font-medium text-[#4A5668] transition-all hover:border-[#C5CFDD] hover:text-[#0B1730] cursor-pointer"
+                "inline-flex h-9 w-9 2xl:w-auto items-center justify-center gap-2 rounded-full border border-[#E2E6EC] bg-white/75 2xl:px-3 text-xs font-medium text-[#4A5668] transition-all hover:border-[#C5CFDD] hover:text-[#0B1730] cursor-pointer"
               )}
             >
-              <Search className="h-3.5 w-3.5" strokeWidth={1.7} aria-hidden="true" />
-              <span className="hidden sm:inline 2xl:inline text-[#4A5668]">Search</span>
+              <Search className="h-3.5 w-3.5 shrink-0" strokeWidth={1.7} aria-hidden="true" />
+              <span className="hidden 2xl:inline text-[#4A5668]">Search</span>
               <kbd className="hidden 2xl:inline rounded bg-[#EEF1F5] px-1.5 py-0.5 font-sans text-[10px] font-medium text-[#4A5668]">
                 ⌘K
               </kbd>
@@ -154,7 +154,7 @@ export function SiteHeader({ navItems, onOpenSearch }: SiteHeaderProps) {
             <Link
               href="/contact"
               prefetch
-              className="hidden sm:inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#0B1730] px-4 py-2 text-[12.5px] font-medium text-white transition-all duration-300 hover:bg-[#17284A] hover:shadow-[0_10px_28px_-10px_rgba(47,107,219,0.55)]"
+              className="hidden sm:inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#0B1730] px-3.5 2xl:px-4 py-2 text-[12px] 2xl:text-[12.5px] font-medium text-white transition-all duration-300 hover:bg-[#17284A] hover:shadow-[0_10px_28px_-10px_rgba(47,107,219,0.55)]"
             >
               Commercial Enquiries
             </Link>

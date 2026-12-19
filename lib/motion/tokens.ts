@@ -7,9 +7,9 @@ export const MOTION_EASE = [0.22, 1, 0.36, 1] as const;
 export const MOTION_DURATION = {
   fast: 0.42,
   page: 0.38,
-  reveal: 0.9,
-  hero: 1.05,
-  image: 1.15,
+  reveal: 0.85,
+  hero: 0.78,
+  image: 1.1,
 } as const;
 
 export const MOTION_STAGGER = 0.08;

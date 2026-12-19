@@ -152,10 +152,18 @@ export function PinnedSequence({
               <AnimatePresence mode="wait">
                 <motion.div
                   key={steps[activeIndex]?.id}
-                  initial={prefersReduced ? false : { opacity: 0, y: 16 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={prefersReduced ? undefined : { opacity: 0, y: -12 }}
-                  transition={{ duration: 0.45, ease: MOTION_EASE }}
+                  initial={
+                    prefersReduced
+                      ? false
+                      : { opacity: 0, y: 22, scale: 0.98, filter: "blur(4px)" }
+                  }
+                  animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
+                  exit={
+                    prefersReduced
+                      ? undefined
+                      : { opacity: 0, y: -16, scale: 0.985, filter: "blur(3px)" }
+                  }
+                  transition={{ duration: 0.48, ease: MOTION_EASE }}
                   className="relative z-10"
                 >
                   <div className="flex items-center justify-between gap-4 mb-8">

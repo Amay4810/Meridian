@@ -32,9 +32,11 @@ export function PageBanner({
         <div className="dot-grid-motif absolute inset-0 opacity-45" />
       </div>
 
-      <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
-        <Breadcrumbs current={breadcrumb} />
-        <div className="max-w-4xl">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-6 lg:px-8">
+        <div className="flex justify-center sm:justify-start">
+          <Breadcrumbs current={breadcrumb} />
+        </div>
+        <div className="max-w-4xl text-center sm:text-left mx-auto sm:mx-0">
           {eyebrow && (
             <Reveal delay={0.04} y={14}>
               <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#3C5068] mb-4">
@@ -47,7 +49,7 @@ export function PageBanner({
           </h1>
           {strapline && (
             <Reveal delay={0.14} y={16}>
-              <p className="mt-5 font-display text-xl sm:text-2xl font-normal tracking-[-0.015em] text-[#4A5668] max-w-2xl">
+              <p className="mt-5 font-display text-xl sm:text-2xl font-normal tracking-[-0.015em] text-[#4A5668] max-w-2xl mx-auto sm:mx-0">
                 {strapline}
               </p>
             </Reveal>

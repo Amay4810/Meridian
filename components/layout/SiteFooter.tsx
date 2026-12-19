@@ -16,9 +16,9 @@ export function SiteFooter() {
   return (
     <footer className="relative border-t border-[#E2E6EC] bg-[#EEF1F5]/75 text-[#0B1730] pb-20 sm:pb-0">
       <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8 py-16 md:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-14 border-b border-[#E2E6EC]">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-14 border-b border-[#E2E6EC] text-center sm:text-left">
           {/* Brand Column */}
-          <div className="md:col-span-5 space-y-5">
+          <div className="md:col-span-5 space-y-5 flex flex-col items-center sm:items-start">
             <MeridianWordmark />
             <p className="font-display text-lg font-medium tracking-[-0.02em] text-[#0B1730] max-w-sm">
               {copy.brand.footerTagline}

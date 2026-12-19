@@ -49,9 +49,9 @@ export default async function HomePage() {
   const latestNews = getPublishedNews().slice(0, 3);
 
   const heroHeader = (
-    <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8 pt-24 sm:pt-24 md:pt-28">
-      <div className="max-w-[1280px]">
-        <h1 className="font-display text-[clamp(2.5rem,5.75vw,8rem)] font-medium leading-[0.98] tracking-[-0.04em] text-[#0B1730]">
+    <div className="mx-auto max-w-[1600px] px-5 sm:px-6 lg:px-8 pt-24 sm:pt-24 md:pt-28">
+      <div className="max-w-[1280px] text-center sm:text-left">
+        <h1 className="font-display text-[clamp(2.45rem,5.75vw,8rem)] font-medium leading-[0.98] tracking-[-0.04em] text-[#0B1730]">
           <MaskedLine mountImmediate delay={0.02}>
             Global resources.
           </MaskedLine>
@@ -64,13 +64,17 @@ export default async function HomePage() {
           </MaskedLine>
         </h1>
 
-        <Reveal delay={0.28} y={16} className="mt-6 md:mt-8 max-w-2xl">
+        <Reveal delay={0.28} y={18} className="mt-6 md:mt-8 max-w-2xl mx-auto sm:mx-0">
           <p className="text-[16px] sm:text-[17.5px] leading-[1.6] text-[#4A5668]">
             {copy.home.heroIntro}
           </p>
         </Reveal>
 
-        <Reveal delay={0.36} y={14} className="mt-7 md:mt-8 flex flex-wrap items-center gap-3.5">
+        <Reveal
+          delay={0.36}
+          y={16}
+          className="mt-7 md:mt-8 flex flex-wrap items-center justify-center sm:justify-start gap-3.5"
+        >
           <MagneticWrapper>
             <Link
               href="/commodities"
@@ -144,8 +148,8 @@ export default async function HomePage() {
       {/* 2. FOUR COMMODITY SECTOR CARDS */}
       <section className="py-20 md:py-32" aria-labelledby="sectors-heading">
         <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
-          <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 md:mb-16">
-            <div className="max-w-2xl">
+          <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 md:mb-16 text-center sm:text-left">
+            <div className="max-w-2xl mx-auto sm:mx-0">
               <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#3C5068] mb-3">
                 Commodity Sectors
               </p>
@@ -158,7 +162,7 @@ export default async function HomePage() {
             </div>
             <Link
               href="/commodities"
-              className="group inline-flex items-center gap-2 text-sm font-medium text-[#0B1730] hover:text-[#2F6BDB] transition-colors shrink-0"
+              className="group inline-flex items-center justify-center sm:justify-start gap-2 text-sm font-medium text-[#0B1730] hover:text-[#2F6BDB] transition-colors shrink-0"
             >
               View full commodity portfolio
               <ArrowRight
@@ -222,7 +226,7 @@ export default async function HomePage() {
         aria-labelledby="choose-path-heading"
       >
         <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
-          <Reveal className="max-w-2xl mb-12">
+          <Reveal className="max-w-2xl mb-12 text-center sm:text-left mx-auto sm:mx-0">
             <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#3C5068] mb-3">
               Commercial Pathways
             </p>
@@ -243,10 +247,10 @@ export default async function HomePage() {
                     <Link
                       href={`/contact?type=${encodeURIComponent(path.type)}`}
                       prefetch
-                      className="flex flex-col justify-between h-full p-8 lg:p-9"
+                      className="flex flex-col justify-between items-center text-center sm:items-start sm:text-left h-full p-8 lg:p-9"
                     >
                       <div>
-                        <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#E2E6EC] bg-[#F8F7F4] text-[#0B1730] mb-7 transition-colors group-hover:bg-[#DCE8FF] group-hover:text-[#2F6BDB] group-hover:border-[#C5D8FF]">
+                        <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#E2E6EC] bg-[#F8F7F4] text-[#0B1730] mb-7 mx-auto sm:mx-0 transition-colors group-hover:bg-[#DCE8FF] group-hover:text-[#2F6BDB] group-hover:border-[#C5D8FF]">
                           <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
                         </div>
                         <h3 className="font-display text-2xl font-medium tracking-[-0.02em] text-[#0B1730] mb-3">

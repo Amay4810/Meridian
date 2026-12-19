@@ -50,6 +50,7 @@ export function SpotlightCard({
       ref={ref}
       onMouseMove={onMove}
       onMouseLeave={onLeave}
+      whileHover={prefersReduced ? undefined : { y: -5 }}
       animate={
         prefersReduced || !enableTilt
           ? undefined
@@ -59,7 +60,7 @@ export function SpotlightCard({
       style={enableTilt ? { transformPerspective: 1000 } : undefined}
       className={cn(
         "relative overflow-hidden card-surface rounded-[28px] transition-shadow duration-500",
-        "hover:shadow-[0_24px_60px_-28px_rgba(11,23,48,0.16)] hover:border-[#CFD7E3]",
+        "hover:shadow-[0_28px_68px_-26px_rgba(11,23,48,0.18)] hover:border-[#C5D2E4]",
         className
       )}
     >
@@ -68,7 +69,7 @@ export function SpotlightCard({
         className="pointer-events-none absolute inset-0 transition-opacity duration-500"
         style={{
           opacity: spot.active ? 1 : 0,
-          background: `radial-gradient(420px circle at ${spot.x}% ${spot.y}%, rgba(220, 232, 255, 0.52), transparent 62%)`,
+          background: `radial-gradient(460px circle at ${spot.x}% ${spot.y}%, rgba(220, 232, 255, 0.72), rgba(47, 107, 219, 0.07) 40%, transparent 68%)`,
         }}
       />
       <div className="relative z-10 h-full">{children}</div>

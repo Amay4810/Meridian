@@ -48,8 +48,16 @@ body {
   color: var(--ink);
   font-size: 1.0625rem;
   line-height: 1.65;
+  overflow-x: hidden;
   overflow-x: clip;
   min-height: 100vh;
+  min-height: 100dvh;
+}
+
+a,
+button,
+[role="button"] {
+  touch-action: manipulation;
 }
 
 /* Lenis smooth scroll helpers */
@@ -95,11 +103,19 @@ html.lenis body {
     0 12px 32px -20px rgba(11, 23, 48, 0.08);
 }
 
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass-panel,
+  .glass-panel-strong {
+    background: rgba(255, 255, 255, 0.96);
+  }
+}
+
 /* Subtle silver-to-blue gradient accent on 1–2 headline words */
 .text-meridian-gradient {
-  background: linear-gradient(112deg, #0B1730 0%, #3C5068 50%, #2F6BDB 100%);
+  background: linear-gradient(112deg, #0B1730 0%, #3C5068 48%, #2F6BDB 100%);
   -webkit-background-clip: text;
   background-clip: text;
+  -webkit-text-fill-color: transparent;
   color: transparent;
 }
 
@@ -123,34 +139,36 @@ html.lenis body {
 /* Slowly drifting pale hero aurora (warm white, silver, pale blue) */
 @keyframes auroraDriftA {
   0% {
-    transform: translate3d(-4%, -3%, 0) scale(1);
+    transform: translate3d(-5%, -4%, 0) scale(1);
   }
   50% {
-    transform: translate3d(5%, 4%, 0) scale(1.08);
+    transform: translate3d(7%, 6%, 0) scale(1.12);
   }
   100% {
-    transform: translate3d(-4%, -3%, 0) scale(1);
+    transform: translate3d(-5%, -4%, 0) scale(1);
   }
 }
 
 @keyframes auroraDriftB {
   0% {
-    transform: translate3d(4%, 2%, 0) scale(1.04);
+    transform: translate3d(5%, 3%, 0) scale(1.06);
   }
   50% {
-    transform: translate3d(-5%, -4%, 0) scale(0.96);
+    transform: translate3d(-7%, -5%, 0) scale(0.94);
   }
   100% {
-    transform: translate3d(4%, 2%, 0) scale(1.04);
+    transform: translate3d(5%, 3%, 0) scale(1.06);
   }
 }
 
 .aurora-blob-a {
-  animation: auroraDriftA 22s ease-in-out infinite;
+  animation: auroraDriftA 18s ease-in-out infinite;
+  will-change: transform;
 }
 
 .aurora-blob-b {
-  animation: auroraDriftB 28s ease-in-out infinite;
+  animation: auroraDriftB 22s ease-in-out infinite;
+  will-change: transform;
 }
 
 @keyframes pulseSoft {

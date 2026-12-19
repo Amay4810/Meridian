@@ -33,14 +33,14 @@ export function HeroMediaExpand({ header, media, className }: HeroMediaExpandPro
       if (headerRef.current) {
         gsap.to(headerRef.current, {
           scale: 0.94,
-          y: -28,
-          opacity: 0.45,
+          y: -44,
+          opacity: 0.25,
           ease: "none",
           scrollTrigger: {
             trigger: sectionRef.current,
             start: "top top",
-            end: "52% top",
-            scrub: 0.8,
+            end: "54% top",
+            scrub: 0.7,
           },
         });
       }
@@ -48,16 +48,17 @@ export function HeroMediaExpand({ header, media, className }: HeroMediaExpandPro
       if (frameRef.current) {
         gsap.fromTo(
           frameRef.current,
-          { scale: 0.92, borderRadius: "32px" },
+          { scale: 0.89, y: 28, borderRadius: "36px" },
           {
             scale: 1,
+            y: 0,
             borderRadius: "20px",
             ease: "none",
             scrollTrigger: {
               trigger: frameRef.current,
-              start: "top 92%",
-              end: "top 24%",
-              scrub: 0.85,
+              start: "top 95%",
+              end: "top 22%",
+              scrub: 0.75,
             },
           }
         );
@@ -66,7 +67,7 @@ export function HeroMediaExpand({ header, media, className }: HeroMediaExpandPro
       if (mediaInnerRef.current) {
         gsap.fromTo(
           mediaInnerRef.current,
-          { scale: 1.07 },
+          { scale: 1.09 },
           {
             scale: 1,
             ease: "none",
@@ -74,7 +75,27 @@ export function HeroMediaExpand({ header, media, className }: HeroMediaExpandPro
               trigger: frameRef.current,
               start: "top bottom",
               end: "bottom top",
-              scrub: 0.9,
+              scrub: 0.85,
+            },
+          }
+        );
+      }
+    });
+
+    mm.add("(max-width: 767px)", () => {
+      if (frameRef.current) {
+        gsap.fromTo(
+          frameRef.current,
+          { scale: 0.94, borderRadius: "28px" },
+          {
+            scale: 1,
+            borderRadius: "20px",
+            ease: "none",
+            scrollTrigger: {
+              trigger: frameRef.current,
+              start: "top 92%",
+              end: "top 35%",
+              scrub: 0.7,
             },
           }
         );
