@@ -1,0 +1,387 @@
+{
+  "brand": {
+    "name": "Meridian Global Resources",
+    "legalName": "Meridian Global Resources L.L.C-FZ",
+    "location": "Dubai, United Arab Emirates",
+    "descriptor": "International Commodity Trading & Strategic Sourcing",
+    "footerTagline": "Global Reach. Commercial Excellence. Trusted Execution.",
+    "copyright": "© 2026 Meridian Global Resources L.L.C-FZ. All rights reserved.",
+    "legalNote": "Website content is for general corporate and commercial information only. Product listings and descriptions are not binding offers, guarantees of availability or commitments to supply. Any transaction is subject to counterparty due diligence, product and availability confirmation, applicable law, and definitive written agreements executed by the relevant parties."
+  },
+  "navOrder": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Commodities", "href": "/commodities" },
+    { "label": "Market Indices & Insights", "href": "/market-indices-insights" },
+    { "label": "Trading Capabilities", "href": "/trading-capabilities" },
+    { "label": "Global Markets", "href": "/global-markets" },
+    { "label": "Compliance", "href": "/compliance" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footerLinks": [
+    { "label": "About", "href": "/about" },
+    { "label": "Commodities", "href": "/commodities" },
+    { "label": "Market Indices & Insights", "href": "/market-indices-insights" },
+    { "label": "Trading Capabilities", "href": "/trading-capabilities" },
+    { "label": "Global Markets", "href": "/global-markets" },
+    { "label": "Compliance", "href": "/compliance" },
+    { "label": "Contact", "href": "/contact" },
+    { "label": "Privacy Policy", "href": "/privacy-policy" },
+    { "label": "Terms of Use", "href": "/terms-of-use" }
+  ],
+  "home": {
+    "heroHeadline": "Global resources. Structured trade. Trusted execution.",
+    "heroIntro": "Meridian Global Resources is an international commodity trading and sourcing company headquartered in Dubai, United Arab Emirates. We connect producers, suppliers and established trading counterparties with industrial, commercial and institutional demand across international markets.",
+    "statementBody": "Our activities span fertilisers, agricultural commodities, metals, minerals and energy products. We bring together market knowledge, strategic sourcing and structured commercial processes to progress opportunities from initial engagement through to contractual execution and delivery coordination. We believe successful commodity trading is built on more than price. It requires credible counterparties, clear contractual frameworks, careful due diligence and disciplined coordination at every stage.",
+    "primaryCta": "Explore Our Markets",
+    "secondaryCta": "Submit a Commercial Enquiry",
+    "trustStrip": "Dubai, United Arab Emirates · Fertilisers · Agricultural commodities · Metals & minerals · Energy products · Counterparty due diligence",
+    "sectorsHeading": "Trading essential resources across connected markets",
+    "choosePathHeading": "How can we help you today?",
+    "paths": [
+      {
+        "id": "purchase",
+        "title": "Source a commodity",
+        "cta": "Submit a Purchase Requirement",
+        "type": "Purchase",
+        "description": "Share your product specification, quantity, origin preferences and destination to discuss sourcing channels."
+      },
+      {
+        "id": "supply",
+        "title": "Offer your products",
+        "cta": "Become a Supply Partner",
+        "type": "Supply",
+        "description": "Connect with Meridian to evaluate international market demand for your production or supply capacity."
+      },
+      {
+        "id": "partnership",
+        "title": "Explore a partnership",
+        "cta": "Discuss a Partnership",
+        "type": "Partnership",
+        "description": "Engage our commercial team regarding ongoing trading relationships and strategic supply-chain cooperation."
+      }
+    ],
+    "aboutHeading": "A disciplined approach to international trade",
+    "aboutBody": "From sourcing and commercial negotiation to documentation, inspection and delivery coordination, Meridian works to establish clear expectations and practical transaction frameworks for every engagement.",
+    "sequenceHeading": "From enquiry to delivery",
+    "sequenceFootnote": "Each transaction remains subject to its own due diligence, approvals and contractual conditions.",
+    "sequenceSteps": [
+      {
+        "id": "engage",
+        "title": "Engage",
+        "description": "Share your requirement or supply opportunity, including commodity, specification, quantity and destination."
+      },
+      {
+        "id": "verify",
+        "title": "Verify",
+        "description": "Counterparty due diligence, KYC and document review, with AML and sanctions considerations."
+      },
+      {
+        "id": "structure",
+        "title": "Structure",
+        "description": "Price mechanisms, delivery terms, payment structures and inspection provisions agreed with the relevant parties."
+      },
+      {
+        "id": "coordinate",
+        "title": "Coordinate",
+        "description": "Documentation, logistics and independent inspection coordination through to agreed delivery."
+      }
+    ],
+    "complianceThemes": [
+      "Counterparty Due Diligence",
+      "Documentation Review",
+      "Applicable Regulatory Considerations"
+    ],
+    "closingCtaHeading": "Discuss a Requirement or Supply Opportunity",
+    "closingCtaButton": "Contact Meridian",
+    "closingLine": "Built on integrity. Focused on execution. Connected to global markets."
+  },
+  "about": {
+    "title": "About Meridian",
+    "strapline": "Commercial perspective. International outlook.",
+    "paragraphs": [
+      "Meridian Global Resources is a Dubai-based international commodity trading and sourcing company focused on connecting supply with demand across essential commodity markets.",
+      "We work with producers, manufacturers, suppliers, trading houses, importers and industrial consumers to identify and develop commercially viable opportunities. Our work combines market intelligence, relationship development, commercial negotiation and structured transaction management.",
+      "International commodity transactions involve multiple counterparties, jurisdictions, delivery routes and contractual obligations. Meridian approaches this environment with a clear focus on professional conduct, transparent communication and careful evaluation of commercial and operational requirements."
+    ],
+    "visionTitle": "Our vision",
+    "vision": "To build Meridian Global Resources into a respected international commodity trading company, recognised by its counterparties for integrity, commercial judgement and dependable execution.",
+    "missionTitle": "Our mission",
+    "mission": "To connect reliable sources of essential commodities with genuine global demand through responsible sourcing, disciplined commercial practices and enduring business relationships.",
+    "valuesTitle": "Our values",
+    "values": [
+      {
+        "title": "Integrity",
+        "description": "Acting transparently and responsibly in our commercial relationships."
+      },
+      {
+        "title": "Accountability",
+        "description": "Taking ownership of agreed responsibilities and communicating clearly."
+      },
+      {
+        "title": "Commercial discipline",
+        "description": "Evaluating opportunities with attention to price, risk, specifications and execution."
+      },
+      {
+        "title": "Partnership",
+        "description": "Building lasting relationships based on mutual confidence and shared objectives."
+      },
+      {
+        "title": "Adaptability",
+        "description": "Responding thoughtfully to changing market conditions and supply requirements."
+      }
+    ],
+    "whyHeading": "Why work with Meridian",
+    "whyStrapline": "A considered partner for complex commodity transactions.",
+    "whyPoints": [
+      {
+        "title": "Broad commodity coverage",
+        "description": "Engagement across agriculture, fertilisers, metals, minerals and energy."
+      },
+      {
+        "title": "International commercial perspective",
+        "description": "A Dubai base with a focus on key global supply and demand markets."
+      },
+      {
+        "title": "Structured engagement",
+        "description": "Clear attention to specifications, quantities, pricing, payment, delivery and documentation."
+      },
+      {
+        "title": "Counterparty focus",
+        "description": "Professional relationships built on credibility, communication and mutual commercial objectives."
+      },
+      {
+        "title": "Execution awareness",
+        "description": "Consideration of inspection, logistics, contractual obligations and transaction requirements."
+      },
+      {
+        "title": "Long-term orientation",
+        "description": "A focus on sustainable commercial relationships rather than isolated enquiries."
+      }
+    ],
+    "whyClosing": "We believe lasting business is built through sound judgement, clear commitments and consistent professional conduct.",
+    "partnerHeading": "Partner with us",
+    "partnerStrapline": "Building supply relationships. Connecting market demand.",
+    "partnerIntro": "Meridian Global Resources welcomes enquiries from established organisations and qualified commercial counterparties across the international commodity supply chain.",
+    "partnerGroups": [
+      "Commodity producers and manufacturers",
+      "Mining companies and mineral suppliers",
+      "Fertiliser manufacturers and distributors",
+      "Agricultural producers and exporters",
+      "Refineries and petroleum suppliers",
+      "International trading houses",
+      "Industrial consumers and processors",
+      "Importers, distributors and procurement organisations",
+      "Institutional and government-linked buyers, where applicable"
+    ],
+    "partnerOutro": "Whether you are seeking access to new markets for your products or evaluating supply channels for your procurement requirements, we welcome the opportunity to understand your objectives.",
+    "partnerCtaSupply": "Become a Supply Partner",
+    "partnerCtaPurchase": "Submit a Purchase Requirement",
+    "closingCta": "Build a commercial relationship with Meridian"
+  },
+  "marketInsights": {
+    "title": "Market Indices & Insights",
+    "strapline": "Market perspective. Relevant information. Informed decisions.",
+    "intro": "Meridian's Market Indices & Insights section is designed to provide business visitors with a clear view of selected commodity-market indicators, benchmark references and developments affecting global supply and demand. It will bring together market information relevant to the sectors in which Meridian operates.",
+    "indexHeading": "Commodity Index & Price References",
+    "indexDescription": "A structured dashboard may display selected benchmark prices and index references for relevant commodities, such as sulphur, fertilisers, copper, aluminium, gold, agricultural commodities and energy products. Each displayed reference must identify the benchmark or source, unit of measure, currency, applicable location or delivery basis, observation date and time, and whether the figure is indicative, delayed or real-time.",
+    "newsHeading": "Market News & Developments",
+    "newsDescription": "A curated news feed covering material developments across commodity markets, including supply and demand, production, trade flows, freight and logistics, policy and regulation, market disruptions and relevant industry announcements.",
+    "commentaryHeading": "Market Commentary & Analysis",
+    "commentaryDescription": "Original Meridian commentary may explain market movements, sector developments and potential commercial implications in a factual, balanced manner. Commentary should distinguish reported facts from analysis and clearly state the date and period being discussed.",
+    "cardLabels": [
+      "Latest Market News",
+      "Commodity Price Watch",
+      "Weekly Market Brief",
+      "Sector Updates",
+      "Trade & Logistics Developments"
+    ],
+    "safeguards": "Use reputable, attributable information providers and obtain the necessary licences or permissions for market data, index values, charts, headlines and excerpts. Do not scrape or republish restricted data. Show source attribution, timestamps, units, currency, benchmark definitions and methodology wherever applicable. Clearly label delayed or indicative data. Correct or remove inaccurate and outdated information promptly. Do not present market commentary as a guaranteed forecast, a firm offer, a bid, or investment advice.",
+    "disclaimer": "This section should be treated as market information for general business purposes only. It is not a price quotation, an offer to buy or sell, a commitment to supply, or a recommendation to trade. Transaction prices and availability must always be confirmed directly with the relevant counterparties.",
+    "websiteNote": "Live or delayed index feeds, third-party news integrations and data licences may involve separate provider agreements and ongoing costs. The developer should confirm technical feasibility, data rights and update frequency before implementation.",
+    "dataGovernance": "Confirm data licence, source attribution, permitted display, API/feed costs, update frequency, time zone, outage behaviour and caching rules before launch."
+  },
+  "capabilities": {
+    "title": "Trading & Commercial Capabilities",
+    "strapline": "From market opportunity to agreed delivery.",
+    "intro": "Meridian's role is to develop and coordinate structured commodity transactions by aligning commercial requirements, counterparties and execution parameters.",
+    "items": [
+      {
+        "id": "international-sourcing",
+        "title": "International sourcing",
+        "description": "Identifying potential supply channels and evaluating product, origin, specification, quantity and delivery requirements against a buyer's needs.",
+        "icon": "globe"
+      },
+      {
+        "id": "supply-offtake",
+        "title": "Supply and offtake relationships",
+        "description": "Developing commercial relationships with producers, manufacturers, exporters, suppliers, trading counterparties and end users.",
+        "icon": "handshake"
+      },
+      {
+        "id": "commercial-structuring",
+        "title": "Commercial structuring",
+        "description": "Working through price mechanisms, quantity schedules, delivery terms, payment structures, inspection provisions and contractual responsibilities with the relevant parties.",
+        "icon": "layers"
+      },
+      {
+        "id": "trade-documentation",
+        "title": "Trade documentation",
+        "description": "Coordinating the review and exchange of relevant commercial and product documentation, subject to the requirements of each transaction and the responsibilities of the parties.",
+        "icon": "file-text"
+      },
+      {
+        "id": "logistics-inspection",
+        "title": "Logistics and inspection coordination",
+        "description": "Liaising with counterparties, logistics providers and independent inspection agencies in relation to agreed loading, transportation, quality and quantity verification arrangements.",
+        "icon": "ship"
+      },
+      {
+        "id": "long-term-supply",
+        "title": "Long-term supply arrangements",
+        "description": "Developing recurring procurement and supply opportunities where commercial performance, availability and mutual agreement support an ongoing relationship.",
+        "icon": "repeat"
+      }
+    ],
+    "cta": "Discuss a Requirement"
+  },
+  "globalMarkets": {
+    "title": "Global Markets & Operations",
+    "strapline": "Dubai-based. Internationally connected.",
+    "paragraphs": [
+      "Headquartered in Dubai, United Arab Emirates, Meridian is positioned within a major international centre for trade, finance, shipping and commercial exchange.",
+      "Our commercial focus extends across the Middle East, Africa, Asia and Europe. Through direct engagement and strategic relationships, we seek to connect supply markets with destinations where essential commodities are required."
+    ],
+    "approachTitle": "Our market approach",
+    "approach": [
+      {
+        "title": "Market requirements",
+        "description": "Understanding the commercial and regulatory requirements of origin and destination markets."
+      },
+      {
+        "title": "Counterparties",
+        "description": "Engaging with relevant producers, suppliers, exporters, importers and end users."
+      },
+      {
+        "title": "Logistics and delivery",
+        "description": "Considering practical transport routes, inspection requirements and delivery obligations."
+      },
+      {
+        "title": "Transaction structure",
+        "description": "Structuring transactions around clearly defined responsibilities and mutually agreed terms."
+      }
+    ],
+    "mapNote": "Highlighted markers represent verified locations confirmed in Meridian's operational registry. Commercial focus regions remain unshaded until confirmed.",
+    "cta": "Connect With Our Team"
+  },
+  "compliance": {
+    "title": "Compliance, Due Diligence & Risk",
+    "strapline": "Confidence begins with verification.",
+    "intro": "Responsible commodity trading depends on credible counterparties, reliable documentation and an appropriate understanding of transaction risk. Meridian recognises the importance of due diligence and compliance throughout the commercial process.",
+    "frameworkTitle": "Our compliance framework",
+    "framework": [
+      "Corporate identity and counterparty due diligence.",
+      "Know Your Customer (KYC) information and document review.",
+      "Anti-money laundering (AML) and applicable sanctions considerations.",
+      "Review of product origin, ownership and supporting documentation.",
+      "Quality and quantity inspection arrangements, where applicable.",
+      "Review of contractual terms, payment mechanisms and delivery responsibilities.",
+      "Risk-based assessment of counterparties, routes and transaction structures."
+    ],
+    "paragraphs": [
+      "Verification and inspection requirements are determined by the nature of the commodity, jurisdiction, transaction and the parties' agreed contractual terms. Where appropriate, independent inspection agencies may be engaged.",
+      "Meridian does not represent that a transaction is approved, verified or guaranteed merely because an enquiry or document has been received. Each transaction remains subject to its own due diligence, approvals and contractual conditions."
+    ],
+    "responsibleTitle": "Responsible Business",
+    "responsibleStrapline": "Long-term trade requires responsible decisions.",
+    "responsibleIntro": "Meridian aims to conduct business with consideration for the commercial, regulatory and operational context in which commodities are sourced and traded.",
+    "responsibleSecond": "We expect professional conduct in our business relationships and seek to work with counterparties who understand the importance of lawful business practices, accurate documentation and responsible supply-chain engagement.",
+    "commitmentsTitle": "Our commitments in practice",
+    "commitments": [
+      "Promote transparent and professional commercial engagement.",
+      "Consider applicable laws, sanctions and regulatory requirements.",
+      "Request appropriate supporting information for products and counterparties.",
+      "Encourage safe and responsible logistics and inspection practices.",
+      "Review material concerns raised during the transaction process."
+    ],
+    "publicationNote": "Only publish formal policy statements, certifications, memberships, emissions targets or audited sustainability claims once approved and supported by company documentation."
+  },
+  "contact": {
+    "title": "Start a commercial conversation.",
+    "intro": "For commodity enquiries, procurement requirements, supply opportunities and strategic partnerships, contact Meridian Global Resources.",
+    "legalName": "Meridian Global Resources L.L.C-FZ",
+    "location": "Dubai, United Arab Emirates",
+    "buttonLabel": "Submit Commercial Enquiry",
+    "confirmation": "Thank you. Your enquiry has been received.",
+    "privacyNote": "Enquiry information will be used to assess and respond to the submitted business request in accordance with the company's published privacy notice. Add a formal privacy policy and consent language before the form goes live.",
+    "steps": [
+      { "number": 1, "title": "About you" },
+      { "number": 2, "title": "Your requirement" },
+      { "number": 3, "title": "Delivery and terms" }
+    ]
+  },
+  "seo": {
+    "/": {
+      "route": "/",
+      "navLabel": "Home",
+      "title": "Meridian Global Resources | Commodity Trading, Market Indices & Insights",
+      "description": "Meridian Global Resources is a Dubai-based international commodity trading and sourcing company providing market insights across fertilisers, agriculture, metals, minerals and energy."
+    },
+    "/about": {
+      "route": "/about",
+      "navLabel": "About",
+      "title": "About Meridian | Meridian Global Resources",
+      "description": "Learn about Meridian Global Resources, a Dubai-based international commodity trading and sourcing company focused on disciplined execution and trusted counterparty relationships."
+    },
+    "/commodities": {
+      "route": "/commodities",
+      "navLabel": "Commodities",
+      "title": "Our Commodities | Meridian Global Resources",
+      "description": "Explore Meridian Global Resources' commodity areas across fertilisers, agricultural commodities, metals, minerals and refined energy products."
+    },
+    "/market-indices-insights": {
+      "route": "/market-indices-insights",
+      "navLabel": "Market Indices & Insights",
+      "title": "Market Indices & Insights | Meridian Global Resources",
+      "description": "Selected commodity-market indicators, news, and commentary framework covering fertilisers, agriculture, metals, minerals and energy."
+    },
+    "/trading-capabilities": {
+      "route": "/trading-capabilities",
+      "navLabel": "Trading Capabilities",
+      "title": "Trading Capabilities | Meridian Global Resources",
+      "description": "Structured commercial capabilities spanning international sourcing, supply and offtake relationships, structuring, documentation, logistics coordination and long-term supply."
+    },
+    "/global-markets": {
+      "route": "/global-markets",
+      "navLabel": "Global Markets",
+      "title": "Global Markets & Operations | Meridian Global Resources",
+      "description": "Headquartered in Dubai, United Arab Emirates, with commercial focus across the Middle East, Africa, Asia and Europe."
+    },
+    "/compliance": {
+      "route": "/compliance",
+      "navLabel": "Compliance",
+      "title": "Compliance, Due Diligence & Responsible Business | Meridian Global Resources",
+      "description": "Meridian's counterparty due diligence, KYC, AML and sanctions considerations, documentation review and responsible business commitments."
+    },
+    "/contact": {
+      "route": "/contact",
+      "navLabel": "Contact",
+      "title": "Contact & Commercial Enquiries | Meridian Global Resources",
+      "description": "Submit a commercial enquiry, purchase requirement, supply proposal or partnership discussion to Meridian Global Resources in Dubai, UAE."
+    },
+    "/privacy-policy": {
+      "route": "/privacy-policy",
+      "navLabel": "Privacy Policy",
+      "title": "Privacy Policy (Draft) | Meridian Global Resources",
+      "description": "Draft privacy policy scaffolding pending legal review for Meridian Global Resources L.L.C-FZ.",
+      "noindex": true
+    },
+    "/terms-of-use": {
+      "route": "/terms-of-use",
+      "navLabel": "Terms of Use",
+      "title": "Terms of Use (Draft) | Meridian Global Resources",
+      "description": "Draft terms of use scaffolding pending legal review for Meridian Global Resources L.L.C-FZ.",
+      "noindex": true
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "disclaimer": "Product categories are indicative of Meridian's areas of commercial interest. Listing a product does not represent continuous availability, ownership, inventory, allocation, exclusive mandate or an offer from a stated origin. All enquiries are subject to product-specific confirmation of grade/specification, form, origin, quantity, availability, counterparties, compliance, inspection arrangements and mutually agreed contractual terms.",
+  "intro": "Meridian's commodity activities address sectors that support agriculture, food supply, industrial production, infrastructure and energy. Product availability, specifications, origins and delivery structures are assessed individually against each enquiry.",
+  "categories": [
+    {
+      "id": "fertilisers",
+      "slug": "fertilisers",
+      "title": "Fertilisers & Agricultural Inputs",
+      "shortTitle": "Fertilisers",
+      "description": "Sourcing essential crop nutrients and agricultural inputs for importers, distributors, agricultural businesses and institutional buyers.",
+      "imageKey": "sector-fertilisers",
+      "products": [
+        {
+          "id": "granular-sulphur",
+          "name": "Granular Sulphur",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "urea-46",
+          "name": "Urea 46% — Granular & Prilled",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "dap",
+          "name": "Diammonium Phosphate (DAP)",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "map",
+          "name": "Monoammonium Phosphate (MAP)",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "npk-custom-blends",
+          "name": "NPK Fertilisers & Custom Blends",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "phosphate-products",
+          "name": "Phosphate Products",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "sulphate-products",
+          "name": "Sulphate Products",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "mcp",
+          "name": "Monocalcium Phosphate (MCP)",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "dcp",
+          "name": "Dicalcium Phosphate (DCP)",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "organic-speciality-fertilisers",
+          "name": "Organic & Speciality Fertilisers",
+          "categoryId": "fertilisers",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        }
+      ]
+    },
+    {
+      "id": "agriculture",
+      "slug": "agriculture",
+      "title": "Agricultural & Food Commodities",
+      "shortTitle": "Agriculture",
+      "description": "Connecting agricultural origins with processors, distributors, importers and food-sector demand.",
+      "imageKey": "sector-agriculture",
+      "products": [
+        {
+          "id": "refined-sugar-icumsa-45",
+          "name": "Refined Sugar — ICUMSA 45",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "raw-vhp-sugar",
+          "name": "Raw & VHP Sugar",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "wheat",
+          "name": "Wheat",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "corn",
+          "name": "Corn",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "rice",
+          "name": "Rice",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "soybeans",
+          "name": "Soybeans",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "coffee",
+          "name": "Coffee",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "cocoa",
+          "name": "Cocoa",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "avocados",
+          "name": "Avocados",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "other-agricultural-commodities",
+          "name": "Other Agricultural Commodities",
+          "categoryId": "agriculture",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        }
+      ]
+    },
+    {
+      "id": "metals-minerals",
+      "slug": "metals-minerals",
+      "title": "Metals & Minerals",
+      "shortTitle": "Metals & Minerals",
+      "description": "Facilitating sourcing opportunities for metals and mineral resources used across manufacturing, infrastructure and industrial supply chains.",
+      "imageKey": "sector-metals",
+      "products": [
+        {
+          "id": "copper-cathodes",
+          "name": "Copper Cathodes",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "copper-scrap",
+          "name": "Copper Scrap",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "copper-concentrates",
+          "name": "Copper Concentrates",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "cobalt",
+          "name": "Cobalt",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "bauxite",
+          "name": "Bauxite",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "ores-mineral-concentrates",
+          "name": "Ores & Mineral Concentrates",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published",
+          "note": "Specific ore descriptors to be confirmed before publication."
+        },
+        {
+          "id": "aluminium-a7-ingots",
+          "name": "Aluminium A7 Ingots",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "gold",
+          "name": "Gold",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "industrial-minerals",
+          "name": "Industrial Minerals",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "other-non-ferrous-metals",
+          "name": "Other Non-Ferrous Metals",
+          "categoryId": "metals-minerals",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        }
+      ]
+    },
+    {
+      "id": "energy-petroleum",
+      "slug": "energy-petroleum",
+      "title": "Energy & Petroleum Products",
+      "shortTitle": "Energy",
+      "description": "Developing commercial sourcing opportunities across refined petroleum products and industrial energy-related commodities.",
+      "imageKey": "sector-energy",
+      "products": [
+        {
+          "id": "en590-10ppm-diesel",
+          "name": "EN590 10 PPM Diesel",
+          "categoryId": "energy-petroleum",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "bitumen-various-grades",
+          "name": "Bitumen — Various Grades",
+          "categoryId": "energy-petroleum",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "petroleum-coke",
+          "name": "Petroleum Coke",
+          "categoryId": "energy-petroleum",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        },
+        {
+          "id": "other-petroleum-derivatives",
+          "name": "Other Petroleum Derivatives",
+          "categoryId": "energy-petroleum",
+          "shortDescription": "Subject to product-specific confirmation of grade, origin, quantity and delivery terms.",
+          "visibilityStatus": "published"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "key": "hero-port-terminal",
+    "filename": "hero-port-terminal.jpg",
+    "path": "/images/hero-port-terminal.jpg",
+    "intendedUse": "Home hero expanding media container",
+    "alt": "Aerial daylight view of a modern deep-water bulk-carrier port terminal with white gantry cranes and calm silver-blue water",
+    "aspectRatio": "16:9",
+    "status": "replace with licensed photo",
+    "notes": "AI-generated high-key architectural visual for pre-launch preview. Replace with licensed photography before commercial launch."
+  },
+  {
+    "key": "sector-fertilisers",
+    "filename": "sector-fertilisers.jpg",
+    "path": "/images/sector-fertilisers.jpg",
+    "intendedUse": "Fertilisers & Agricultural Inputs sector card and Commodities banner",
+    "alt": "Bright daylight view of modern pale storage domes and brushed-aluminum conveyor structures under a clear pale sky",
+    "aspectRatio": "4:3",
+    "status": "replace with licensed photo",
+    "notes": "AI-generated high-key architectural visual for pre-launch preview. Replace with licensed photography before commercial launch."
+  },
+  {
+    "key": "sector-agriculture",
+    "filename": "sector-agriculture.jpg",
+    "path": "/images/sector-agriculture.jpg",
+    "intendedUse": "Agricultural & Food Commodities sector card and section accent",
+    "alt": "Aerial morning view of clean white cylindrical grain export silos beside sunlit golden-cream agricultural fields",
+    "aspectRatio": "4:3",
+    "status": "replace with licensed photo",
+    "notes": "AI-generated high-key architectural visual for pre-launch preview. Replace with licensed photography before commercial launch."
+  },
+  {
+    "key": "sector-metals",
+    "filename": "sector-metals.svg",
+    "path": "/images/sector-metals.svg",
+    "intendedUse": "Metals & Minerals sector card placeholder",
+    "alt": "Minimalist pale silver-blue architectural placeholder illustrating stacked refined metal cathode and ingot geometries",
+    "aspectRatio": "4:3",
+    "status": "replace with licensed photo",
+    "notes": "Pale duotone geometric SVG placeholder (image generation quota reached during build). Replace with licensed high-key photography of copper cathodes or aluminium ingots."
+  },
+  {
+    "key": "sector-energy",
+    "filename": "sector-energy.jpg",
+    "path": "/images/sector-energy.jpg",
+    "intendedUse": "Energy & Petroleum Products sector card and section accent",
+    "alt": "Symmetrical white cylindrical marine energy storage tanks and steel pipelines along a calm pale coastal terminal",
+    "aspectRatio": "4:3",
+    "status": "replace with licensed photo",
+    "notes": "AI-generated high-key architectural visual for pre-launch preview. Replace with licensed photography before commercial launch."
+  },
+  {
+    "key": "about-logistics",
+    "filename": "about-logistics.jpg",
+    "path": "/images/about-logistics.jpg",
+    "intendedUse": "Home About section and About page banner",
+    "alt": "Elevated daylight perspective of a modern intermodal freight rail corridor and white logistics depot toward a coastal horizon",
+    "aspectRatio": "16:9",
+    "status": "replace with licensed photo",
+    "notes": "AI-generated high-key architectural visual for pre-launch preview. Replace with licensed photography before commercial launch."
+  },
+  {
+    "key": "capabilities-shipping",
+    "filename": "capabilities-shipping.jpg",
+    "path": "/images/capabilities-shipping.jpg",
+    "intendedUse": "Trading Capabilities banner and editorial visual",
+    "alt": "Top-down aerial daylight view of a modern dry bulk vessel gliding smoothly across calm pale silver-blue water",
+    "aspectRatio": "16:9",
+    "status": "replace with licensed photo",
+    "notes": "AI-generated high-key architectural visual for pre-launch preview. Replace with licensed photography before commercial launch."
+  },
+  {
+    "key": "dubai-coast-trade",
+    "filename": "dubai-coast-trade.svg",
+    "path": "/images/dubai-coast-trade.svg",
+    "intendedUse": "Global Markets page banner placeholder",
+    "alt": "Minimalist pale silver-blue contour and horizon placeholder representing Dubai's coastal maritime trade gateway",
+    "aspectRatio": "16:9",
+    "status": "replace with licensed photo",
+    "notes": "Pale duotone coastal contour SVG placeholder (image generation quota reached during build). Replace with licensed high-key morning photography of Dubai's coastal trade horizon."
+  },
+  {
+    "key": "compliance-inspection",
+    "filename": "compliance-inspection.svg",
+    "path": "/images/compliance-inspection.svg",
+    "intendedUse": "Compliance & Responsible Business page banner placeholder",
+    "alt": "Minimalist pale silver-blue architectural placeholder representing precision inspection and verification frameworks",
+    "aspectRatio": "16:9",
+    "status": "replace with licensed photo",
+    "notes": "Pale duotone verification geometry SVG placeholder (image generation quota reached during build). Replace with licensed high-key port inspection or laboratory sampling photography."
+  }
+]

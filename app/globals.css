@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #F8F7F4;
+  --color-card: #FFFFFF;
+  --color-soft: #EEF1F5;
+  --color-ink: #0B1730;
+  --color-secondary: #4A5668;
+  --color-hairline: #E2E6EC;
+  --color-steel: #A9B4C2;
+  --color-slate: #3C5068;
+  --color-accent: #2F6BDB;
+  --color-accent-tint: #DCE8FF;
+
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-inter-tight), "Inter Tight", var(--font-inter), system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg-base: #F8F7F4;
+  --bg-card: #FFFFFF;
+  --bg-soft: #EEF1F5;
+  --ink: #0B1730;
+  --ink-secondary: #4A5668;
+  --hairline: #E2E6EC;
+  --steel: #A9B4C2;
+  --slate: #3C5068;
+  --accent: #2F6BDB;
+  --accent-tint: #DCE8FF;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(226, 230, 236, 0.9);
+  --ease-meridian: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  background-color: var(--bg-base);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--ink);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+/* Lenis smooth scroll helpers */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* Subtle futuristic surfaces */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(226, 230, 236, 0.9);
+  box-shadow:
+    0 1px 2px rgba(11, 23, 48, 0.03),
+    0 14px 40px -18px rgba(11, 23, 48, 0.09);
+}
+
+.glass-panel-strong {
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid rgba(226, 230, 236, 0.95);
+  box-shadow:
+    0 1px 2px rgba(11, 23, 48, 0.04),
+    0 20px 50px -24px rgba(11, 23, 48, 0.12);
+}
+
+.card-surface {
+  background: #FFFFFF;
+  border: 1px solid #E2E6EC;
+  box-shadow:
+    0 1px 2px rgba(11, 23, 48, 0.025),
+    0 12px 32px -20px rgba(11, 23, 48, 0.08);
+}
+
+/* Subtle silver-to-blue gradient accent on 1–2 headline words */
+.text-meridian-gradient {
+  background: linear-gradient(112deg, #0B1730 0%, #3C5068 50%, #2F6BDB 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Fine dot grid motif at very low opacity */
+.dot-grid-motif {
+  background-image: radial-gradient(rgba(60, 80, 104, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Thin luminous accent line */
+.accent-hairline {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(47, 107, 219, 0) 0%,
+    rgba(47, 107, 219, 0.45) 50%,
+    rgba(47, 107, 219, 0) 100%
+  );
+}
+
+/* Slowly drifting pale hero aurora (warm white, silver, pale blue) */
+@keyframes auroraDriftA {
+  0% {
+    transform: translate3d(-4%, -3%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(5%, 4%, 0) scale(1.08);
+  }
+  100% {
+    transform: translate3d(-4%, -3%, 0) scale(1);
+  }
+}
+
+@keyframes auroraDriftB {
+  0% {
+    transform: translate3d(4%, 2%, 0) scale(1.04);
+  }
+  50% {
+    transform: translate3d(-5%, -4%, 0) scale(0.96);
+  }
+  100% {
+    transform: translate3d(4%, 2%, 0) scale(1.04);
+  }
+}
+
+.aurora-blob-a {
+  animation: auroraDriftA 22s ease-in-out infinite;
+}
+
+.aurora-blob-b {
+  animation: auroraDriftB 28s ease-in-out infinite;
+}
+
+@keyframes pulseSoft {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+.hq-pulse-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulseSoft 3.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Accessible skip link & focus ring */
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 100;
+  background: #0B1730;
+  color: #FFFFFF;
+  padding: 10px 18px;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: top 180ms ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+  outline: 2px solid #2F6BDB;
+  outline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid #2F6BDB;
+  outline-offset: 3px;
+}
+
+/* Command palette subtle animations */
+[cmdk-root] {
+  width: 100%;
+}
+
+[cmdk-item][data-selected="true"] {
+  background-color: #EEF1F5;
+  color: #0B1730;
+}
+
+/* Strictly honor reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob-a,
+  .aurora-blob-b,
+  .hq-pulse-ring {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

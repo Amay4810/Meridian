@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none" role="img" aria-label="Abstract architectural silver-blue illustration of stacked refined metal ingots">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F7FA"/>
+      <stop offset="55%" stop-color="#E7ECF3"/>
+      <stop offset="100%" stop-color="#D7E2F1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#DCE8FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCE5F1"/>
+    </linearGradient>
+    <linearGradient id="sideL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8D3E1"/>
+      <stop offset="100%" stop-color="#AAB8CB"/>
+    </linearGradient>
+    <linearGradient id="sideR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E1E7F0"/>
+      <stop offset="100%" stop-color="#C2CEDE"/>
+    </linearGradient>
+    <linearGradient id="copperTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2DDD0"/>
+      <stop offset="100%" stop-color="#D9B6A2"/>
+    </linearGradient>
+    <linearGradient id="copperL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9A28C"/>
+      <stop offset="100%" stop-color="#A8826E"/>
+    </linearGradient>
+    <linearGradient id="copperR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2C4B2"/>
+      <stop offset="100%" stop-color="#C49D88"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#3C5068" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+
+  <!-- Soft floor shadow planes -->
+  <ellipse cx="600" cy="670" rx="430" ry="110" fill="#0B1730" fill-opacity="0.045"/>
+
+  <!-- Back architectural grid lines -->
+  <g stroke="#3C5068" stroke-opacity="0.09" stroke-width="1">
+    <line x1="0" y1="220" x2="1200" y2="220"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="680" x2="1200" y2="680"/>
+    <line x1="300" y1="0" x2="300" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="900" y1="0" x2="900" y2="900"/>
+  </g>
+
+  <!-- Isometric aluminium & refined copper cathode stack -->
+  <g transform="translate(600 465)">
+    <!-- Rear silver ingot row -->
+    <g transform="translate(-170 -50)">
+      <polygon points="0,-70 155,-145 310,-70 155,5" fill="url(#topA)" stroke="#FFFFFF" stroke-width="1"/>
+      <polygon points="0,-70 155,5 155,140 0,65" fill="url(#sideL)"/>
+      <polygon points="155,5 310,-70 310,65 155,140" fill="url(#sideR)"/>
+      <line x1="4" y1="10" x2="155" y2="85" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="155" y1="85" x2="306" y2="10" stroke="#3C5068" stroke-opacity="0.14" stroke-width="1"/>
+    </g>
+
+    <!-- Front-left refined copper cathode plates -->
+    <g transform="translate(-265 45)">
+      <polygon points="0,-40 130,-105 260,-40 130,25" fill="url(#copperTop)" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1"/>
+      <polygon points="0,-40 130,25 130,115 0,50" fill="url(#copperL)"/>
+      <polygon points="130,25 260,-40 260,50 130,115" fill="url(#copperR)"/>
+      <path d="M0 -18 L130 47 L260 -18 M0 4 L130 69 L260 4 M0 26 L130 91 L260 26" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2"/>
+    </g>
+
+    <!-- Front-right brushed aluminium ingot stack -->
+    <g transform="translate(20 20)">
+      <polygon points="0,-55 155,-130 310,-55 155,20" fill="url(#topA)" stroke="#FFFFFF" stroke-width="1.2"/>
+      <polygon points="0,-55 155,20 155,125 0,50" fill="url(#sideL)"/>
+      <polygon points="155,20 310,-55 310,50 155,125" fill="url(#sideR)"/>
+      <path d="M0 -28 L155 47 L310 -28 M0 0 L155 75 L310 0 M0 26 L155 101 L310 26" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.2"/>
+    </g>
+
+    <!-- Subtle elevated blue-accented light wafer -->
+    <g transform="translate(-55 -140)">
+      <polygon points="0,-32 105,-84 210,-32 105,20" fill="#FFFFFF" fill-opacity="0.92" stroke="#2F6BDB" stroke-opacity="0.35" stroke-width="1.2"/>
+      <polygon points="0,-32 105,20 105,48 0,-4" fill="#DCE8FF"/>
+      <polygon points="105,20 210,-32 210,-4 105,48" fill="#EEF3FC"/>
+    </g>
+  </g>
+</svg>
